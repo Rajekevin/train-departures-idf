@@ -1,0 +1,50 @@
+{
+  "name": "train-departures-idf",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vinxi dev",
+    "build": "vinxi build",
+    "start": "vinxi start"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.51.0",
+    "@tanstack/react-router": "1.120.20",
+    "@tanstack/router-devtools": "1.120.20",
+    "@tanstack/start": "1.120.20",
+    "@vitejs/plugin-react": "^4.3.0",
+    "clsx": "^2.1.0",
+    "lucide-react": "^0.400.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^2.4.0",
+    "tailwindcss": "^3.4.0",
+    "vinxi": "0.5.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0",
+    "typescript": "^5.5.0",
+    "vite-tsconfig-paths": "^6.1.1"
+  },
+  "overrides": {
+    "@tanstack/router-generator": "1.120.20",
+    "@tanstack/router-plugin": "1.120.20",
+    "@tanstack/react-start-plugin": "1.120.17",
+    "@tanstack/server-functions-plugin": "1.120.17",
+    "@tanstack/start-server-functions-handler": "1.120.19",
+    "@tanstack/start-server-functions-ssr": "1.120.19",
+    "@tanstack/start-server-functions-client": "1.120.19",
+    "@tanstack/start-server-functions-server": "1.120.17",
+    "@tanstack/start-api-routes": "1.120.19",
+    "@tanstack/react-start-client": "1.120.20",
+    "@tanstack/react-start-server": "1.120.20",
+    "@tanstack/react-start-router-manifest": "1.120.19",
+    "@tanstack/start-server-core": "1.120.19",
+    "@tanstack/start-client-core": "1.120.19",
+    "@tanstack/router-core": "1.120.19",
+    "vite": "^6.1.0"
+  }
+}

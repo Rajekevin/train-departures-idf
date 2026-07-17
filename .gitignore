@@ -1,0 +1,24 @@
+# Dependencies
+node_modules
+
+# Secrets — ne jamais committer, voir .env.example pour le template
+.env
+.env.local
+.env.*.local
+
+# Build
+.output
+.vinxi
+.vite
+dist
+
+# Artefacts générés par vinxi au démarrage (app.config.timestamp_*.js à la racine)
+app.config.timestamp_*.js
+
+# Route tree généré par TanStack Router (régénéré à chaque build)
+app/routeTree.gen.ts
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
