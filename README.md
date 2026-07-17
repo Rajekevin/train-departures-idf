@@ -1,6 +1,15 @@
 # Départs IDF 🚆
 
+![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![TanStack Start](https://img.shields.io/badge/TanStack-Start-FF4154)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?logo=tailwindcss&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-installable-5A0FC8?logo=pwa&logoColor=white)
+
 PWA affichant en temps réel les prochains départs d'un arrêt Île-de-France Mobilités, sous la forme d'un tableau d'affichage de gare : prochain train mis en avant, liste des départs suivants, et un mode "écran de gare" plein écran pensé pour être affiché sur une borne/tablette.
+
+![Capture d'écran de Départs IDF](docs/screenshot.png)
 
 ## Stack technique
 
